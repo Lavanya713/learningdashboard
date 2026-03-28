@@ -1,0 +1,230 @@
+/* ===============================
+   HEADER
+================================ */
+
+header{
+  text-align:center;
+  margin-bottom:20px;
+    color:#4B0082;
+}
+
+header h1{
+  color:#4B0082;
+  font-weight:700;
+  letter-spacing:1px;
+  font-size:38px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+footer{
+  text-align:center;
+  margin-top:30px;
+  color:crimson;
+  font-weight:600;
+}
+
+/* ===============================
+   GLOBAL PAGE
+================================ */
+
+.page,
+.intro-container,
+.login-container{
+  text-align:center;
+  padding:40px;
+}
+
+/* ===============================
+   INTRO PAGE
+================================ */
+
+.intro-container{
+  max-width:700px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+.intro-container h1{
+  font-size:40px;
+  margin-bottom:20px;
+  color:#4B0082;
+  font-weight:700;
+}
+
+.intro-container p{
+  font-size:18px;
+  margin-bottom:30px;
+  line-height:1.6;
+  color:#00008B;
+  font-weight:500;
+}
+
+/* ===============================
+   LOGIN PAGE
+================================ */
+
+.login-container{
+  max-width:420px;
+  margin:auto;
+  padding:20px;
+}
+
+.login-container h2{
+  margin-bottom:25px;
+  font-size:30px;
+  color:#6A0DAD;
+  font-weight:700;
+}
+
+/* ===============================
+   INPUT FIELDS
+================================ */
+
+input{
+  width:100%;
+  padding:14px 18px;
+  border-radius:25px;
+  border:2px solid #6A0DAD;
+  margin-bottom:18px;
+  font-size:16px;
+  font-weight:500;
+  background:white;
+  color:#00008B;
+  transition:all 0.25s ease;
+}
+
+input:focus{
+  outline:none;
+  border-color:#4B0082;
+  box-shadow:0 0 10px rgba(106,13,173,0.4);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+button{
+  padding:14px 30px;
+  font-size:18px;
+  font-weight:600;
+  border-radius:30px;
+  border:none;
+  cursor:pointer;
+  background:linear-gradient(135deg,#4B0082,#00008B);
+  color:gold;
+  transition:all 0.3s ease;
+  justify-content:center;
+  align-items:center;
+  gap:20px;   /* 🔥 THIS creates space between buttons */
+  margin-top:15px;
+  flex-wrap:wrap;
+}
+
+button:hover{
+  transform:translateY(-3px) scale(1.05);
+  background:linear-gradient(135deg,#6A0DAD,#0000CD);
+  box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* ===============================
+   ERROR MESSAGE
+================================ */
+
+.error{
+  color:#B22222;
+  font-size:14px;
+  margin-bottom:12px;
+  font-weight:600;
+}
+
+/* ===============================
+   DASHBOARD TEXT
+================================ */
+
+.page h2{
+  margin-bottom:25px;
+  color:#4B0082;
+  font-size:32px;
+  font-weight:700;
+}
+
+/* General text color */
+.page p,
+.page h3,
+.page h4,
+.page h5,
+.page span{
+  color:#4B0082;
+  font-weight:600;
+}
+
+/* ===============================
+   REMOVE BULLETS (DOTS)
+================================ */
+
+ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+/* ===============================
+   ACTIVITIES / LIST TEXT
+================================ */
+
+ul li{
+  color:#4B0082;
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+/* ===============================
+   TIMELINE CARD
+================================ */
+
+.card{
+  max-width:700px;
+  margin:auto;
+  padding:20px;
+}
+
+.card h3{
+  color:#6A0DAD;
+  font-size:26px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.card ul{
+  list-style:none;
+  padding:0;
+}
+
+/* ✅ FIXED: changed from blue to purple */
+.card ul li{
+  margin-bottom:12px;
+  font-size:18px;
+  color:#4B0082;  /* CHANGED HERE */
+  font-weight:600;
+  padding:12px;
+  background:rgba(255,255,255,0.7);
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  line-height:1.6;
+  transition:all 0.25s ease;
+}
+
+.card ul li:hover{
+  transform:scale(1.02);
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Direct centering */
+.react-calendar{
+  margin:30px auto;
+  display:block;
+}

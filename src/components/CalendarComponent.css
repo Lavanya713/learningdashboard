@@ -1,0 +1,65 @@
+/* Background Styling */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Calendar Container */
+.calendar-container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.calendar-container:hover {
+  transform: translateY(-5px);
+}
+
+/* Selected Date Text */
+.calendar-container p {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* React Calendar Custom Styling */
+.react-calendar {
+  border: none;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.react-calendar__tile {
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+.react-calendar__tile:hover {
+  background: #667eea;
+  color: white;
+}
+
+.react-calendar__tile--active {
+  background: #764ba2 !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+.react-calendar__navigation button {
+  color: #667eea;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.react-calendar__navigation button:hover {
+  background: #f0f0f0;
+  border-radius: 10px;
+}
